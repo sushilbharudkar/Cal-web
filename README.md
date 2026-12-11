@@ -7,7 +7,7 @@ A clean, responsive, dark-themed calculator built with plain HTML, CSS and JavaS
 
 ## Live Demo
 
-https://your-username.github.io/repo-name/
+https://github.com/sushilbharudkar/Cal-web.git
 
 ## Features
 
@@ -77,39 +77,5 @@ https://your-username.github.io/repo-name/
 3. Under Source, choose "Deploy from a branch".
 4. Select the main branch and the root folder, then click Save.
 5. After a minute or two, the site will be live at https://your-username.github.io/repo-name/
-
-## Customization
-
-The colours are set with CSS variables at the top of style.css:
-
-```css
-:root {
-  --ink: #f5f3ee;       /* main text */
-  --muted: #b3b4b0;     /* secondary text */
-  --pink: #ed6094;      /* accent colour */
-  --pink-dark: #f178a4; /* accent highlight */
-  --cream: #19191c;     /* page background */
-  --line: #353539;      /* borders */
-}
-```
-
-Change these values to give the calculator a different look.
-
-## How It Works
-
-1. currentInput stores the number shown on the display.
-2. accumulator stores the running result of earlier operations.
-3. pendingOperator stores the operator waiting for the next number.
-4. waitingForOperand and justEvaluated decide whether the next digit starts a new number.
-5. When an operator is pressed while another is pending, the pending calculation is solved first. This is what makes chained calculations work.
-
-## Contributing
-
-1. Fork the repository.
-2. Create a new branch for your change.
-3. Commit your changes and push the branch.
-4. Open a pull request.
-
-## License
 
 This project is available under the MIT License.
