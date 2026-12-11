@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A clean, responsive calculator for everyday calculations."
+    />
+    <title>Calculator — Clear Space</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <span class="topbar-note">A little clarity, every day.</span>
+      </header>
+
+      <section class="calculator-layout" aria-label="Calculator">
+        <div class="intro">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR DAILY TOOL</span>
+          <h1>Make room<br />for <span>what’s next.</span></h1>
+          <p>
+            Quick calculations, no clutter. Just you and the numbers that move
+            you forward.
+          </p>
+        </div>
+
+        <div class="calculator-card">
+          <div class="calculator-heading">
+            <div>
+              <span class="calculator-label">STANDARD</span>
+              <h2>Calculator</h2>
+            </div>
+            <span class="live-indicator" aria-label="Ready">
+              <span></span> READY
+            </span>
+          </div>
+
+          <div class="display" aria-live="polite" aria-atomic="true">
+            <div class="expression" id="expression" aria-label="Previous calculation">
+              &nbsp;
+            </div>
+            <div class="result" id="display" aria-label="Current value">0</div>
+            <div class="display-message" id="message" role="status">&nbsp;</div>
+          </div>
+
+          <div class="keypad" aria-label="Calculator keypad">
+            <button class="key key-utility" type="button" data-action="clear" aria-label="Clear all">AC</button>
+            <button class="key key-utility" type="button" data-action="sign" aria-label="Change sign">+/−</button>
+            <button class="key key-utility" type="button" data-action="percent" aria-label="Percentage">%</button>
+            <button class="key key-operator" type="button" data-operator="/" aria-label="Divide">÷</button>
+
+            <button class="key" type="button" data-digit="7">7</button>
+            <button class="key" type="button" data-digit="8">8</button>
+            <button class="key" type="button" data-digit="9">9</button>
+            <button class="key key-operator" type="button" data-operator="*" aria-label="Multiply">×</button>
+
+            <button class="key" type="button" data-digit="4">4</button>
+            <button class="key" type="button" data-digit="5">5</button>
+            <button class="key" type="button" data-digit="6">6</button>
+            <button class="key key-operator" type="button" data-operator="-" aria-label="Subtract">−</button>
+
+            <button class="key" type="button" data-digit="1">1</button>
+            <button class="key" type="button" data-digit="2">2</button>
+            <button class="key" type="button" data-digit="3">3</button>
+            <button class="key key-operator" type="button" data-operator="+" aria-label="Add">+</button>
+
+            <button class="key key-delete" type="button" data-action="delete" aria-label="Delete last digit">DEL</button>
+            <button class="key" type="button" data-digit="0">0</button>
+            <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+            <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+          </div>
+
+          <div class="calculator-footer">
+            <span>Simple by design.</span>
+            <span>Made for your flow <span class="footer-sparkle">✳</span></span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>TAKE IT ONE STEP AT A TIME.</span>
+        <span>© 2025 CLEARSPACE</span>
+      </footer>
+    </main>
+  </body>
+</html>
