@@ -1,6 +1,6 @@
 # ClearSpace Calculator
 
-A clean, responsive, dark-themed calculator built with plain HTML, CSS and JavaScript. No frameworks, no build step, no clutter.
+A clean, responsive, dark-themed calculator built with plain HTML, CSS and JavaScript.
 
 <!-- Add a screenshot of the app here -->
 <!-- ![ClearSpace Calculator screenshot](screenshot.png) -->
@@ -78,4 +78,12 @@ https://github.com/sushilbharudkar/Cal-web.git
 4. Select the main branch and the root folder, then click Save.
 5. After a minute or two, the site will be live at https://your-username.github.io/repo-name/
 
-This project is available under the MIT License.
+## 📄 License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👤 Author
+
+GitHub: [@sushilbharudkar](https://github.com/susilbharudkar)
