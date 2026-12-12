@@ -5,11 +5,11 @@ A clean, responsive, dark-themed calculator built with plain HTML, CSS and JavaS
 <!-- Add a screenshot of the app here -->
 <!-- ![ClearSpace Calculator screenshot](screenshot.png) -->
 
-## Live Demo
+## 🌐 Live Demo
 
 https://github.com/sushilbharudkar/Cal-web.git
 
-## Features
+## ✨ Features
 
 1. Basic arithmetic: addition, subtraction, multiplication and division.
 2. Chained operations: calculations are solved step by step as you enter them.
@@ -23,7 +23,7 @@ https://github.com/sushilbharudkar/Cal-web.git
 10. Accessibility: ARIA labels on every key, screen reader friendly display and visible focus outlines.
 11. Reduced motion support: animations are turned off for users who prefer less motion.
 
-## Keyboard Shortcuts
+## ⌨️ Keyboard Shortcuts
 
 | Key             | Action            |
 | --------------- | ----------------- |
@@ -35,14 +35,14 @@ https://github.com/sushilbharudkar/Cal-web.git
 | Escape          | Clear all         |
 | %               | Percentage        |
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 1. HTML5 for the page structure.
 2. CSS3 for styling, using Grid, Flexbox, custom properties, media queries and animations.
 3. JavaScript (ES6+) for the calculator logic, with no external libraries.
 4. Google Fonts: DM Sans and Manrope.
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 ├── index.html   -> Page layout and calculator markup
@@ -51,7 +51,7 @@ https://github.com/sushilbharudkar/Cal-web.git
 └── README.md    -> Project documentation
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 1. Clone the repository:
 
@@ -70,7 +70,7 @@ https://github.com/sushilbharudkar/Cal-web.git
 
    Then open http://localhost:8000 in your browser.
 
-## Deploying to GitHub Pages
+## 📤 Deploying to GitHub Pages
 
 1. Push the project to a GitHub repository.
 2. Open the repository and go to Settings, then Pages.
